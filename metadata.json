@@ -1,0 +1,7 @@
+{
+  "name": "Ladybug",
+  "description": "A premium ride-sharing application with a sleek, modern interface.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-ladybug-green: #00D084;
+  --color-ladybug-dark: #0B1527;
+  --color-ladybug-gray: #F5F7FA;
+  --color-ladybug-text-muted: #6B7280;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-ladybug-gray text-ladybug-dark transition-colors duration-300;
+  }
+}
+
+.mobile-container {
+  @apply max-w-[430px] mx-auto min-h-screen bg-white dark:bg-ladybug-dark shadow-2xl relative overflow-hidden flex flex-col transition-colors duration-300;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
